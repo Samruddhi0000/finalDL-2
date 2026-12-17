@@ -1,0 +1,22 @@
+ Install and open the required software
+Step 1: Open Anaconda Prompt
+Click the Windows Start button, type Anaconda Prompt, and open it.
+Step 2: Check whether the environment already exists
+If you already created the dlpractical environment earlier, do not create it again. If it does not exist, run:
+conda create -n dlpractical python=3.11 -y
+Step 3: Activate the environment
+conda activate dlpractical
+You should see (dlpractical) at the beginning of the command prompt line.
+Step 4: Install the required libraries
+python -m pip install tensorflow numpy matplotlib pandas jupyter ipykernel
+If TensorFlow is already installed, pip may report that the requirement is already satisfied. If you get an installation error, keep
+the exact error message and check your Python version and TensorFlow compatibility rather than repeatedly reinstalling.
+Step 5: Register the environment as a Jupyter kernel
+python -m ipykernel install --user --name dlpractical --display-name "Python (dlpractical)"
+Step 6: Start Jupyter Notebook
+jupyter notebook
+A browser window should open. In Jupyter, choose New fi Python (dlpractical). If you do not see that option,
+refresh the browser. If the notebook opens with another kernel, use Kernel fi Change Kernel fi Python
+(dlpractical).
+Step 7: Rename and save your notebook
+Rename it to Practical_2_Feedforward_Neural_Network. Save using File fi Save Notebook or Ctrl + S
